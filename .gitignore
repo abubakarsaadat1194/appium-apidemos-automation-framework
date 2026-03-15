@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env/
+
+# Pytest
+.pytest_cache/
+
+# Mac
+.DS_Store
+
+# VSCode
+.vscode/
+
+# IntelliJ / PyCharm
+.idea/
+
+# Logs
+*.log
+
+# Appium logs
+appium.log
+
+# Coverage
+htmlcov/
+.coverage
+
+# Build
+dist/
+build/
+
+# APK (optional keep or ignore)
+# app/*.apk
